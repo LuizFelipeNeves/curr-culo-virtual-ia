@@ -1,0 +1,201 @@
+{
+  "personalInfo": {
+    "name": "Luiz Felipe Neves",
+    "title": "Desenvolvedor Full Stack Sênior | Node.js & React.js",
+    "location": "Lorena – SP",
+    "email": "androidfelipe23@gmail.com",
+    "linkedin": "https://linkedin.com/in/luizfelipeneves0",
+    "github": "https://github.com/LuizFelipeNeves"
+  },
+  "summary": "Desenvolvedor Full Stack Sênior com mais de 5 anos de experiência comprovada na arquitetura e construção de aplicações web escaláveis, APIs de alta performance e soluções inovadoras orientadas a automação. Atuo de ponta a ponta no ciclo de desenvolvimento, abrangendo definição arquitetural, modelagem de dados, implementação, garantia de observabilidade e otimização de performance.\n\nPossuo experiência sólida na integração de Inteligência Artificial aplicada à automação de processos, processamento de linguagem natural (PLN), OCR, análise de dados e na construção de assistentes virtuais com memória contextual. Demonstro forte atuação em arquitetura de sistemas modernos, microsserviços, mensageria e aplicações orientadas a eventos.",
+  "skills": [
+    {
+      "category": "Backend",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "Nest.js",
+        "Koa.js",
+        "APIs REST, SOAP, GraphQL",
+        "Arquiteturas Serverless",
+        "Mensageria (RabbitMQ, SQS, Pub/Sub)",
+        "MySQL, PostgreSQL, MongoDB, Redis",
+        "Modelagem relacional e NoSQL"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "React.js",
+        "Next.js",
+        "Redux",
+        "Tailwind CSS, Styled Components",
+        "AngularJS",
+        "HTML5, CSS3"
+      ]
+    },
+    {
+      "category": "Inteligência Artificial e Automação",
+      "items": [
+        "Integração com LLMs (OpenAI, Claude, Gemini, DeepSeek)",
+        "Geração de imagens com IA",
+        "OCR (Tesseract)",
+        "Chatbots com memória contextual",
+        "Automação de fluxos"
+      ]
+    },
+    {
+      "category": "DevOps e Observabilidade",
+      "items": [
+        "Docker, Git",
+        "CI/CD (GitHub Actions, Vercel, AWS)",
+        "Sentry, Elastic, Kibana, CloudWatch",
+        "Jest",
+        "Design Patterns",
+        "Inglês técnico"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "Thomson Reuters Brasil",
+      "role": "Software Development Engineer",
+      "period": "mar/2021 – ago/2025",
+      "location": "Remoto",
+      "description": [
+        "Desenvolvi e mantive APIs robustas em Node.js, integrando serviços internos e externos e otimizando endpoints críticos, com redução de latência de até 25%.",
+        "Atuei no desenvolvimento de aplicações web com React.js e na sustentação de projetos legados em AngularJS, conduzindo refatorações estratégicas, correções e melhorias estruturais para garantir estabilidade, escalabilidade e melhor experiência do usuário.",
+        "Participei de padronização arquitetural com componentização reutilizável para acelerar o desenvolvimento e assegurar consistência técnica.",
+        "Realizei monitoramento contínuo de performance e observabilidade com Sentry, Elastic, Kibana e AWS CloudWatch, antecipando incidentes e assegurando a saúde das aplicações.",
+        "Uso de Sonar para avaliar questões de Segurança em aplicações."
+      ]
+    },
+    {
+      "id": "exp-1772030877779",
+      "company": "GSW Soluções Integradas (Embraer)",
+      "role": "Desenvolvedor Node.js / React.js",
+      "period": "out/2019 – mar/2021",
+      "location": "São José dos Campos – SP",
+      "description": [
+        "Migração de Backbone.js para React.js + Redux.",
+        "Implementação de funcionalidades em React.",
+        "Desenvolvimento de microserviços com bancos SQL e NoSQL.",
+        "Metodologia Scrum."
+      ]
+    },
+    {
+      "id": "exp-1772031024519",
+      "company": "Paiva & Toni Soluções em TI ",
+      "role": "Freelance - Desenvolvedor de backend",
+      "period": "jul de 2020 - dez de 2020",
+      "location": "Remoto",
+      "description": [
+        "Migração de dados usando web scraping (MYSQL + AWS S3), Sincronização de dados (COUCHDB + MYSQL), Atualizações no sistema em AngularJS + API Express",
+        "Desenvolvimento de Scrapers utilizando filas/messageria, consumo de integrações/consulta de dados.",
+        "Desenvolvimento de API's RESTFULL com Documentação com Swagger, Pequenas aplicações com React.js/Pug.js, + Serverless, Arquitetura de pipeline de dados."
+      ]
+    },
+    {
+      "id": "exp-1772031242666",
+      "company": "Instituto Nacional de Pesquisas Espaciais (INPE)",
+      "role": "Bolsista - Iniciação Cientifica",
+      "period": "ago 2018 – jul/2019",
+      "location": "Cachoeira Paulista",
+      "description": [
+        "Desenvolvimento com Python",
+        "Projeto de Iniciação cientifica para validação de Modelagem de estimativas de radiação solar via imagens GOES-16"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "name": "MotoBR",
+      "url": "https://motobr.vercel.app",
+      "description": "Desenvolvi uma plataforma digital fullstack moderna para compra e venda de veículos, focada em escalabilidade.",
+      "highlights": [
+        "Implementei funcionalidades de cadastro e gerenciamento de anúncios.",
+        "Desenvolvi e gerenciei o sistema de autenticação de usuários.",
+        "Criei um painel administrativo completo para controle e gestão.",
+        "Projetei a arquitetura para garantir escalabilidade e facilitar futuras integrações."
+      ],
+      "stack": "Node.js, Next.js, MongoDB, Tailwind, Serverless"
+    },
+    {
+      "id": "proj-2",
+      "name": "OnlyChat",
+      "url": "https://www.onlychat.com.br",
+      "description": "Desenvolvi uma plataforma de comunicação focada em automação inteligente e integração com Inteligência Artificial.\nEmpresa - Customize-IA - CNPJ 61.945.974/0001-32 - Campinas-SP",
+      "highlights": [
+        "Implementei funcionalidade de conversa por chat com IA, aprimorando a interação do usuário.",
+        "Uso de IA Geração de imagens .",
+        "Arquitetei um sistema modular, garantindo facilidade de expansão e manutenção, escalabilidade.",
+        "API com Serveless."
+      ],
+      "stack": "Node.js, Next.js, APIs de IA"
+    },
+    {
+      "id": "proj-3",
+      "name": "Bingo M",
+      "url": "https://bingo-m.vercel.app",
+      "description": "Desenvolvi uma aplicação web de bingo, utilizando Go (backend) e React (frontend), priorizando performance, concorrência e lógica de jogo determinística.",
+      "highlights": [
+        "Construí o backend em Go, gerenciando o controle de sorteios e a geração eficiente de cartelas.",
+        "Modelei e implementei as regras do jogo, garantindo a validação precisa dos resultados.",
+        "Projetei a arquitetura para suportar múltiplas sessões simultâneas de jogo.",
+        "Desenvolvi o frontend em React, implementando gerenciamento de estado em tempo real para uma experiência fluida.",
+        "Planejei a arquitetura para futura expansão para multiplayer com sincronização via WebSocket."
+      ],
+      "stack": "Go, React"
+    },
+    {
+      "id": "proj-4",
+      "name": "g10-sync",
+      "url": "https://github.com/LuizFelipeNeves/g10-sync",
+      "description": "Desenvolvi uma extensão focada na sincronização e automação de dados financeiros, utilizando engenharia reversa das plataformas Genial Investimentos e Investidor10 para extração e processamento.",
+      "highlights": [
+        "Realizei análises detalhadas e interceptação de requisições para compreender o funcionamento das APIs.",
+        "Reconstruí fluxos de dados complexos com base no comportamento observado das aplicações.",
+        "Implementei processos de normalização e sincronização de informações financeiras.",
+        "Criei uma estrutura modular para facilitar a integração eficiente entre diferentes sistemas."
+      ],
+      "stack": "JavaScript, APIs"
+    },
+    {
+      "id": "proj-5",
+      "name": "Escola Racing",
+      "url": "https://escola-racing.vercel.app",
+      "description": "Desenvolvi uma plataforma de gestão completa para cursos e reservas.",
+      "highlights": [
+        "Implementei um sistema de checkout robusto, suportando múltiplos meios de pagamento.",
+        "Criei funcionalidades para gestão administrativa eficiente.",
+        "Otimizei o processo de upload de imagens para melhorar a performance e experiência do usuário."
+      ],
+      "stack": ""
+    },
+    {
+      "id": "proj-6",
+      "name": "Pirata Food",
+      "url": "https://piratafood.vercel.app",
+      "description": "Desenvolvi uma aplicação web para pedidos online.",
+      "highlights": [
+        "Criei um cardápio digital interativo e de fácil navegação.",
+        "Implementei funcionalidades de carrinho de compras e checkout simplificado.",
+        "Desenvolvi um sistema para gestão eficiente de pedidos."
+      ],
+      "stack": "React, Node.js, MongoDb, Next.js"
+    },
+    {
+      "id": "proj-7",
+      "name": "Ticket Digital",
+      "url": "https://ticket-digital.vercel.app",
+      "description": "Desenvolvi um sistema de compra e validação digital de ingressos, atualmente em evolução.",
+      "highlights": [
+        "Projetei e implementei uma interface responsiva, garantindo usabilidade em diferentes dispositivos.",
+        "Criei a estrutura para futuras implementações de validação de ingressos via QR Code."
+      ],
+      "stack": "React, Tailwind"
+    }
+  ]
+}
