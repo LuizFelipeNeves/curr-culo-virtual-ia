@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@media print {
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: white !important;
+  }
+  section {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  h1, h2, h3, h4 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  li, p {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
